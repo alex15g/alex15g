@@ -64,4 +64,4 @@ I diagnose and repair the electrical systems on my own car:
 
 ### 📫 Contact
 
-[alexandrugavris2005@gmail.com](mailto:alexandrugavris2005@gmail.com) · [linkedin.com/in/alex-gavris](https://www.linkedin.com/in/alex-gavris)
+[alexandrugavris2005@gmail.com](mailto:alexandrugavris2005@gmail.com) · [linkedin.com/in/alex-gavris](https://www.linkedin.com/in/alexandru-c%C4%83t%C4%83lin-gavri%C8%99/)
