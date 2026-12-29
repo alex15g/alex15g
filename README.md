@@ -1,43 +1,67 @@
-# Hi there 👋, I'm Alexandru Gavriș
+# Hi, I'm Alexandru Gavriș 👋
 
-**Software Developer | Backend Architecture & Embedded Systems | 2nd Place GDG Hackathon**
+**Computer Engineering Student | Embedded Software & Hardware | Automotive, IoT, Robotics**
 
-I am a 3rd-year Computer Engineering student at the Technical University of Cluj-Napoca (UTCN), bridging the gap between low-level hardware constraints and high-performance backend systems. Whether I'm designing physical data acquisition prototypes in C/C++ or architecting concurrent Dockerized APIs in Java, I enjoy building structured, fault-tolerant systems from the ground up.
+I'm a 3rd-year Computer Engineering student at the Technical University of Cluj-Napoca (UTCN). I like working where software meets hardware: writing firmware, wiring the prototype, measuring what goes wrong and fixing it. I'm most interested in **automotive embedded systems**, along with IoT and robotics.
 
-### 💼 Experience & Achievements
-* 🥈 **2nd Place Winner out of ~15 teams** at the Google Developer Groups (GDG) Hackathon.
-* 💻 **Software Developer Intern at Life is Hard S.A.** – Automated business processes and dispatched documents ~95% faster via a custom PHP/MySQL platform and 24Broker API integration.
-* ♟️ **Competitive Chess Player (13 years)** – Peak Elo 1800, 3rd Place Nationals. Taught me how to evaluate engineering trade-offs and execute strategies under pressure.
+🔎 **Looking for an internship or junior role in embedded software or hardware testing.**
 
 ---
 
 ### 🚀 Featured Projects
 
-* **[L7 API Gateway & Load Balancer](https://github.com/alex15g/l7-api-gateway)** *(Java 17, TCP/IP, Docker, Concurrency)*
-  Architected a multi-threaded reverse proxy from scratch using native Blocking I/O (`ServerSocket`, `ExecutorService`). Features a thread-safe Token-Bucket rate limiter, dynamic hot-reloading, active TCP health checks, and a JVM graceful shutdown hook. 
-  *📈 Performance:* Load-tested with `autocannon`, sustaining **3,700+ req/s** with zero dropped connections under 100 concurrent clients.
+**[SmartKey: Self Check-in Key Box for Cabins](https://github.com/alex15g/Smartkey)**
+`ESP32` `C` `ESP-IDF` `FreeRTOS` `MQTT` `Spring Boot`
+* Firmware that releases a key on a valid PIN or staff RFID card and stays locked when power is lost
+* Keypad, RC522 reader (SPI), OLED (I2C), door and key sensors, and a 12 V lock driven through a relay
+* MQTT QoS 1 commands with acknowledgements and retries, plus backup codes that work offline
+* 410 firmware logic tests run on the PC, with CI on GitHub Actions
 
-* **[AI Defense Telemetry Engine (SafeStart)](https://github.com/tudor-stack/drivesafe)** *(Python, FastAPI, React Native)*
-  Built in exactly 48 hours for the GDG Hackathon. Developed data processing pipelines that ingested raw smartphone telemetry (accelerometer, gyroscope) and classified aggressive driving patterns using kinematic thresholds and multi-LLM architecture.
+**[Multi-Sensor Stress Detector](https://github.com/alex15g/Arduino-Stress-Detector)**
+`ATmega328P` `C++` `Python` `I2C` `1-Wire` `ADC` `UART`
+* Combines heart rate, skin conductance, skin temperature and movement into one stress score
+* Calibrates to each user and filters the signals on the microcontroller
+* Python/pySerial test bench that runs 60 checks per run on the live telemetry
 
-* **[MIPS32 Pipelined Microprocessor](https://github.com/alex15g/MIPS32-Pipeline-VHDL)** *(VHDL, FPGA)*
-  Architected a 32-bit 5-stage pipelined MIPS processor with custom ISA extensions. Deployed and physically validated the synthesized bitstream on an FPGA to execute custom assembly routines from ROM.
+**[Real-Time Anomaly Detector on FPGA](https://github.com/alex15g/Z-Score-Anomaly-Detector)**
+`VHDL` `Artix-7` `AXI4-Stream` `Fixed-Point` `UART` `Python`
+* Sliding-window Z-score in Q15.16 fixed-point at 100 MHz, about 983k samples/s in simulation
+* Tested on the Basys 3 board: 553/553 results matched the Python reference model
+
+**[SafeStart: Aggressive Driving Detection](https://github.com/tudor-stack/drivesafe)** 🥈
+`Python` `FastAPI` `React Native`
+* Detects aggressive driving from phone accelerometer, gyroscope and GPS data
+* Built in 48 hours by a team of 3; I worked on the FastAPI backend and data integration
+* 2nd place out of 15 teams at the AI Defense Hackathon (Google Developer Groups)
+
+**More:** [MIPS32 pipelined processor](https://github.com/alex15g/MIPS32-Pipeline-VHDL) (VHDL) · [L7 API gateway](https://github.com/alex15g/l7-api-gateway) (Java) · [Chess analytics](https://github.com/alex15g/chess-performance-analytics) (Spring Boot, Python, Power BI)
 
 ---
 
-### 🛠️ Technical Arsenal
+### 🚗 Hands-on Automotive: BMW E93
 
-* **Backend & Systems:** Java 17, Python, PHP, FastAPI, Laravel, C/C++
-* **Architecture & DevOps:** Docker, TCP/IP, Concurrent Programming, RESTful APIs, OOP, Design Patterns
-* **Databases:** MySQL, SQL Server, JDBC, Relational Normalization
-* **Hardware & Embedded:** VHDL, x86 Assembly, Finite State Machines (FSM), Microcontrollers (Arduino/ATmega), Sensor Integration (I2C, OneWire)
-* **Tools:** Git, Docker, IntelliJ IDEA, Vivado, Postman
+I diagnose and repair the electrical systems on my own car:
+* **Charging system:** traced the fault with a multimeter to worn regulator brushes, replaced the regulator and verified charging under load
+* **Soft-close trunk:** found two broken wires with continuity tests, then soldered and insulated them
+* **CarPlay retrofit:** backed up the original CIC head unit and installed open-source CarPlay software
 
 ---
 
-### 📫 Let's Connect
+### 🛠️ Skills
 
-I am currently looking for an **Internship in Backend or Embedded Systems** to transition from academic prototypes to real-world engineering.
+* **Languages:** C/C++, Python, VHDL, Java, MIPS and x86 assembly, MATLAB
+* **Embedded & FPGA:** ESP32, AVR, FreeRTOS, UART, I2C, SPI, 1-Wire, ADC, GPIO, MQTT, AXI4-Stream
+* **Electronics & Lab:** multimeter, oscilloscope (academic lab), continuity and diode testing, soldering
+* **Testing & Tools:** pytest, pySerial, JUnit, Vivado, CMake, Git, GitHub Actions
 
-* **Email:** alexandrugavris2005@gmail.com
-* **LinkedIn:** [linkedin.com/in/alexandru-cătălin-gavriş](https://linkedin.com/in/alexandru-cătălin-gavriş)
+---
+
+### 💼 Experience & Activities
+
+* **Software Developer Intern, Life is Hard S.A.** (07/2026 – 09/2026): built a PHP/MySQL platform for insurance brokers, integrated with the 24Broker API
+* **Student Mentor, UTCN:** mentoring 1st-year students
+* **Chess player since 2010:** FIDE Elo 1834, team captain, 3rd place at the National Team Championship
+
+### 📫 Contact
+
+[alexandrugavris2005@gmail.com](mailto:alexandrugavris2005@gmail.com) · [linkedin.com/in/alex-gavris](https://www.linkedin.com/in/alex-gavris)
